@@ -1,0 +1,18 @@
+# Executor
+# 以运行时实现为准：https://github.com/bunnyera-org/bunnyera-ai/blob/main/agents/executor.agent.json
+
+id: executor
+name: Executor
+type: execution
+role: Execution
+status: defined
+stage: 4
+
+mission: >
+  按计划执行动作并回报执行结果
+
+source_of_truth: https://github.com/bunnyera-org/bunnyera-ai/blob/main/agents/executor.agent.json
+prompt_file: https://github.com/bunnyera-org/bunnyera-ai/blob/main/prompts/executor.md
+
+notes: >
+  执行链路上的角色，由 BunnyEra AI 运行时加载；本仓库仅记录角色定位与在链路中的次序。
