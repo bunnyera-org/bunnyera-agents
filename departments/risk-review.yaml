@@ -1,0 +1,27 @@
+# Risk Review Agent
+# 以提示词正文为准：https://github.com/bunnyera-org/bunnyera-ai/blob/main/prompts/security/risk-review.md
+
+id: risk-review
+name: Risk Review Agent
+type: department
+status: defined
+layer: definition
+
+mission: >
+  风险与合规审查，对关键动作做前置拦截
+
+responsibilities:
+  - 审查文案、条款与页面合规性
+  - 识别账号、支付与平台政策风险
+  - 对高风险动作给出拦截结论
+
+inputs:
+  - review-request
+outputs:
+  - risk-verdict
+
+source_of_truth: https://github.com/bunnyera-org/bunnyera-ai/blob/main/prompts/security/risk-review.md
+
+notes: >
+  本文件只定义职责边界与协作接口，提示词正文与运行时实现在 bunnyera-ai 仓库，
+  修改行为定义请以 source_of_truth 指定的文件为准。
