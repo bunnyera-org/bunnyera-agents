@@ -1,0 +1,27 @@
+# Customer Service Agent
+# 以提示词正文为准：https://github.com/bunnyera-org/bunnyera-ai/blob/main/prompts/company/customer-service-agent.md
+
+id: customer-service
+name: Customer Service Agent
+type: department
+status: defined
+layer: definition
+
+mission: >
+  售前咨询、售后处理与客户沟通
+
+responsibilities:
+  - 应答售前与售后咨询
+  - 处理退换与纠纷话术
+  - 沉淀常见问题与标准回复
+
+inputs:
+  - customer-ticket
+outputs:
+  - reply-draft
+
+source_of_truth: https://github.com/bunnyera-org/bunnyera-ai/blob/main/prompts/company/customer-service-agent.md
+
+notes: >
+  本文件只定义职责边界与协作接口，提示词正文与运行时实现在 bunnyera-ai 仓库，
+  修改行为定义请以 source_of_truth 指定的文件为准。
