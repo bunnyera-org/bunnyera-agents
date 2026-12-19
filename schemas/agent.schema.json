@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/bunnyera-org/bunnyera-agents/schemas/agent.schema.json",
+  "title": "BunnyEra Agent Definition",
+  "description": "部门角色与执行角色的定义规范。本仓库只描述职责边界与交接契约，行为正文以 source_of_truth 为准。",
+  "type": "object",
+  "required": ["id", "name", "type", "status", "mission", "responsibilities", "inputs", "outputs", "source_of_truth"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$",
+      "description": "全局唯一标识，小写短横线命名"
+    },
+    "name": { "type": "string", "description": "展示名称" },
+    "type": { "type": "string", "enum": ["department", "execution"] },
+    "status": { "type": "string", "enum": ["defined", "planned", "deprecated"] },
+    "layer": { "type": "string", "enum": ["definition"], "description": "本仓库内角色固定为 definition" },
+    "role": { "type": "string", "description": "执行角色的细分定位，如 Orchestrator / Planning" },
+    "stage": { "type": "integer", "minimum": 1, "description": "执行角色在编排链路中的次序" },
+    "mission": { "type": "string", "minLength": 1, "description": "一句话职责" },
+    "responsibilities": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" },
+      "description": "职责清单，须彼此不重叠"
+    },
+    "inputs": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" },
+      "description": "上游交付物的标识，用于判断能否串联"
+    },
+    "outputs": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" },
+      "description": "本角色交付物的标识"
+    },
+    "source_of_truth": {
+      "type": "string",
+      "format": "uri",
+      "description": "提示词正文或运行时实现的权威位置，禁止在本仓库复制正文"
+    },
+    "prompt_file": { "type": "string", "format": "uri", "description": "执行角色的提示词文件地址" },
+    "notes": { "type": "string", "description": "补充说明与维护约定" }
+  }
+}
