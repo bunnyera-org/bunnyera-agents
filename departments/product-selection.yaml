@@ -1,0 +1,27 @@
+# Product Selection Agent
+# 以提示词正文为准：https://github.com/bunnyera-org/bunnyera-ai/blob/main/prompts/company/product-selection-agent.md
+
+id: product-selection
+name: Product Selection Agent
+type: department
+status: defined
+layer: definition
+
+mission: >
+  跨境选品：需求识别、竞争评估与选品决策
+
+responsibilities:
+  - 按目标市场与品类筛选候选商品
+  - 评估竞争强度与利润空间
+  - 输出选品结论与建议
+
+inputs:
+  - product-candidates
+outputs:
+  - selection-report
+
+source_of_truth: https://github.com/bunnyera-org/bunnyera-ai/blob/main/prompts/company/product-selection-agent.md
+
+notes: >
+  本文件只定义职责边界与协作接口，提示词正文与运行时实现在 bunnyera-ai 仓库，
+  修改行为定义请以 source_of_truth 指定的文件为准。
