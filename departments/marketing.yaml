@@ -1,0 +1,27 @@
+# Marketing Agent
+# 以提示词正文为准：https://github.com/bunnyera-org/bunnyera-ai/blob/main/prompts/company/marketing-agent.md
+
+id: marketing
+name: Marketing Agent
+type: department
+status: defined
+layer: definition
+
+mission: >
+  营销内容与渠道投放策略
+
+responsibilities:
+  - 生成广告文案与社媒内容
+  - 制定渠道投放组合
+  - 跟踪内容表现并迭代
+
+inputs:
+  - content-brief
+outputs:
+  - campaign-plan
+
+source_of_truth: https://github.com/bunnyera-org/bunnyera-ai/blob/main/prompts/company/marketing-agent.md
+
+notes: >
+  本文件只定义职责边界与协作接口，提示词正文与运行时实现在 bunnyera-ai 仓库，
+  修改行为定义请以 source_of_truth 指定的文件为准。
