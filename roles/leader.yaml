@@ -1,0 +1,18 @@
+# Leader
+# 以运行时实现为准：https://github.com/bunnyera-org/bunnyera-ai/blob/main/agents/leader.agent.json
+
+id: leader
+name: Leader
+type: execution
+role: Orchestrator
+status: defined
+stage: 1
+
+mission: >
+  对整体任务结果负责，定方向、定验收标准、协调其他角色
+
+source_of_truth: https://github.com/bunnyera-org/bunnyera-ai/blob/main/agents/leader.agent.json
+prompt_file: https://github.com/bunnyera-org/bunnyera-ai/blob/main/prompts/leader.md
+
+notes: >
+  执行链路上的角色，由 BunnyEra AI 运行时加载；本仓库仅记录角色定位与在链路中的次序。
