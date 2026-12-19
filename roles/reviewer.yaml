@@ -1,0 +1,18 @@
+# Reviewer
+# 以运行时实现为准：https://github.com/bunnyera-org/bunnyera-ai/blob/main/agents/reviewer.agent.json
+
+id: reviewer
+name: Reviewer
+type: execution
+role: Review
+status: defined
+stage: 5
+
+mission: >
+  校验产出是否满足验收标准，给出通过或打回结论
+
+source_of_truth: https://github.com/bunnyera-org/bunnyera-ai/blob/main/agents/reviewer.agent.json
+prompt_file: https://github.com/bunnyera-org/bunnyera-ai/blob/main/prompts/reviewer.md
+
+notes: >
+  执行链路上的角色，由 BunnyEra AI 运行时加载；本仓库仅记录角色定位与在链路中的次序。
