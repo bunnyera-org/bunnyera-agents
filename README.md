@@ -74,3 +74,7 @@ BunnyEra Claw             执行引擎
 ## Contact
 
 admin@bunnyera.com
+
+## License
+
+本仓库的文档与角色定义以 [MIT License](LICENSE) 发布。各实现仓的许可以其自身声明为准。
