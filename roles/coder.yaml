@@ -1,0 +1,18 @@
+# Coder
+# 以运行时实现为准：https://github.com/bunnyera-org/bunnyera-ai/blob/main/agents/coder.agent.json
+
+id: coder
+name: Coder
+type: execution
+role: Build
+status: defined
+stage: 3
+
+mission: >
+  产出代码、脚本与结构化配置
+
+source_of_truth: https://github.com/bunnyera-org/bunnyera-ai/blob/main/agents/coder.agent.json
+prompt_file: https://github.com/bunnyera-org/bunnyera-ai/blob/main/prompts/coder.md
+
+notes: >
+  执行链路上的角色，由 BunnyEra AI 运行时加载；本仓库仅记录角色定位与在链路中的次序。
