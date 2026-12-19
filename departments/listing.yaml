@@ -1,0 +1,27 @@
+# Listing Agent
+# 以提示词正文为准：https://github.com/bunnyera-org/bunnyera-ai/blob/main/prompts/company/listing-agent.md
+
+id: listing
+name: Listing Agent
+type: department
+status: defined
+layer: definition
+
+mission: >
+  商品上架：标题、卖点、属性与合规字段的组装
+
+responsibilities:
+  - 生成符合平台规则的标题与属性
+  - 整合图文素材形成上架包
+  - 校验上架信息的合规性
+
+inputs:
+  - product-candidates
+outputs:
+  - listing-package
+
+source_of_truth: https://github.com/bunnyera-org/bunnyera-ai/blob/main/prompts/company/listing-agent.md
+
+notes: >
+  本文件只定义职责边界与协作接口，提示词正文与运行时实现在 bunnyera-ai 仓库，
+  修改行为定义请以 source_of_truth 指定的文件为准。
