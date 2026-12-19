@@ -1,0 +1,18 @@
+# Planner
+# 以运行时实现为准：https://github.com/bunnyera-org/bunnyera-ai/blob/main/agents/planner.agent.json
+
+id: planner
+name: Planner
+type: execution
+role: Planning
+status: defined
+stage: 2
+
+mission: >
+  把任务拆解为可执行步骤与交付物清单
+
+source_of_truth: https://github.com/bunnyera-org/bunnyera-ai/blob/main/agents/planner.agent.json
+prompt_file: https://github.com/bunnyera-org/bunnyera-ai/blob/main/prompts/planner.md
+
+notes: >
+  执行链路上的角色，由 BunnyEra AI 运行时加载；本仓库仅记录角色定位与在链路中的次序。
