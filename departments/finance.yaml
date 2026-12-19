@@ -1,0 +1,27 @@
+# Finance Agent
+# 以提示词正文为准：https://github.com/bunnyera-org/bunnyera-ai/blob/main/prompts/company/finance-agent.md
+
+id: finance
+name: Finance Agent
+type: department
+status: defined
+layer: definition
+
+mission: >
+  收付款、对账与财务口径管理
+
+responsibilities:
+  - 整理收款与结算数据
+  - 执行对账与差异标注
+  - 输出财务口径报表
+
+inputs:
+  - settlement-data
+outputs:
+  - finance-report
+
+source_of_truth: https://github.com/bunnyera-org/bunnyera-ai/blob/main/prompts/company/finance-agent.md
+
+notes: >
+  本文件只定义职责边界与协作接口，提示词正文与运行时实现在 bunnyera-ai 仓库，
+  修改行为定义请以 source_of_truth 指定的文件为准。
